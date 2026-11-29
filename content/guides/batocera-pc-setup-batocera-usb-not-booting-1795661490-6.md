@@ -21,7 +21,7 @@ Restart and enter your PC's boot menu (often F12, F11, or Esc during startup). L
 
 ## Confirm Boot Order and Mode
 
-Enter BIOS/UEFI settings and check the boot order. The USB drive should be first, or use the one-time boot menu. Also check whether the system is in UEFI or Legacy mode. Batocera images are typically UEFI; if your PC is set to Legacy only, it may skip the drive. Switch to UEFI or enable CSM if needed. Save and exit. If the PC still returns to the existing OS, the drive is likely not bootable or the port is failing.
+Enter BIOS/UEFI settings and check the boot order. Prefer the one-time boot menu so you can test without permanently changing the order. Confirm the mode expected by the exact Batocera image and version: some images boot in UEFI mode, others need Legacy/CSM. Do not assume every Batocera build is UEFI-only. If Secure Boot is enabled, check the Batocera Secure Boot documentation for that version; disable it only when the documented image requires it, and record the setting first. If BitLocker is enabled, save the recovery key and understand the recovery prompt before changing firmware settings. Save and exit. If the PC still returns to the existing OS, test the drive on another PC before concluding that the port or image is faulty.
 
 ## Verification Test
 
@@ -29,7 +29,7 @@ After adjusting, restart and watch for the Batocera splash. If you see it, the f
 
 ## Rollback and Recovery
 
-If changes to BIOS cause problems, note your original settings and restore them. If the USB drive is faulty, reflash it or use a different drive. For persistent issues,
+If changes to firmware cause problems, restore the original settings you recorded, including Secure Boot and boot mode. If BitLocker prompts for recovery, use the saved recovery key. If the USB drive is faulty, reflash it or use a different drive. For persistent issues, include the exact Batocera version, image mode (UEFI/Legacy), Secure Boot state, and the PC model in your request.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
 
