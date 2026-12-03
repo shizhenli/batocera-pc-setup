@@ -1,7 +1,7 @@
 ---
 title: "Batocera Controllers Not Detected: A Step-by-Step Diagnosis Before the Menu"
 description: "Batocera boots from USB but your controller doesn't respond? Follow these checks to diagnose why batocera controllers aren't detected and restore input."
-seo_title: "Batocera Controllers Not Detected: Fix No Input at the Menu"
+seo_title: "Batocera Controllers Not Detected: A Step-by-Step Diagnosis Before the Menu"
 seo_description: "Batocera boots from USB but your controller doesn't respond? Follow these checks to diagnose why batocera controllers aren't detected and restore input."
 keywords:
   - "batocera controllers"

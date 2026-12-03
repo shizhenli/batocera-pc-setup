@@ -1,7 +1,7 @@
 ---
 title: "Batocera Controllers: No Input at Menu When Booting from USB"
 description: "Controller not detected after booting Batocera from USB? Follow these step-by-step checks to restore input at the menu and get back to gaming."
-seo_title: "Batocera Controllers Not Detected at Menu: USB Boot Fix"
+seo_title: "Batocera Controllers: No Input at Menu When Booting from USB"
 seo_description: "Controller not detected after booting Batocera from USB? Follow these step-by-step checks to restore input at the menu and get back to gaming."
 keywords:
   - "batocera controllers"

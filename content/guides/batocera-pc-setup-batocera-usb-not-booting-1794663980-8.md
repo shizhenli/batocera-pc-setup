@@ -1,7 +1,7 @@
 ---
 title: "Batocera USB Not Booting: Diagnose the Skip and Restore Boot"
 description: "Troubleshoot Batocera USB not booting when your PC skips the drive and returns to the existing OS. Step-by-step checks for boot order, USB integrity, and verification."
-seo_title: "Batocera USB Not Booting: Fix PC Skipping USB and Returning to OS"
+seo_title: "Batocera USB Not Booting: Diagnose the Skip and Restore Boot"
 seo_description: "Troubleshoot Batocera USB not booting when your PC skips the drive and returns to the existing OS. Step-by-step checks for boot order, USB integrity, and verification."
 keywords:
   - "batocera usb not booting"

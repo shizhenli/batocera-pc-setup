@@ -1,7 +1,7 @@
 ---
 title: "Batocera Controller Not Detected: Diagnose Input Before the Menu"
 description: "Step-by-step diagnosis for when Batocera boots from USB but your controller is not detected at the menu. Check ports, cables, and controller mode, then verify input."
-seo_title: "Batocera Controller Not Detected: Fix No Input at the Menu"
+seo_title: "Batocera Controller Not Detected: Diagnose Input Before the Menu"
 seo_description: "Step-by-step diagnosis for when Batocera boots from USB but your controller is not detected at the menu. Check ports, cables, and controller mode, then verify input."
 keywords:
   - "batocera controller not detected"

@@ -1,7 +1,7 @@
 ---
 title: "Batocera Controllers: Diagnose No Input at the Menu Before Replacing Hardware"
 description: "Batocera boots but your controller does nothing at the menu? Follow this controlled diagnosis to confirm whether the controller is not detected and restore input."
-seo_title: "Batocera Controllers Not Detected: Fix No Input at the Menu"
+seo_title: "Batocera Controllers: Diagnose No Input at the Menu Before Replacing Hardware"
 seo_description: "Batocera boots but your controller does nothing at the menu? Follow this controlled diagnosis to confirm whether the controller is not detected and restore input."
 keywords:
   - "batocera controllers"

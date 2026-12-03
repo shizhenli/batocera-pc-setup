@@ -1,7 +1,7 @@
 ---
 title: "Batocera Black Screen After Boot: Isolate the Display Before Reinstalling"
 description: "Fix Batocera black screen after boot on a USB PC setup. Check video output, resolution, and safe mode to isolate the display issue before reinstalling."
-seo_title: "Batocera Black Screen After Boot: Fix the Splash-to-Black Display"
+seo_title: "Batocera Black Screen After Boot: Isolate the Display Before Reinstalling"
 seo_description: "Fix Batocera black screen after boot on a USB PC setup. Check video output, resolution, and safe mode to isolate the display issue before reinstalling."
 keywords:
   - "batocera black screen after boot"

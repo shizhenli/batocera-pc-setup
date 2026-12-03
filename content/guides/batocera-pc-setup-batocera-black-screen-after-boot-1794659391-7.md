@@ -1,7 +1,7 @@
 ---
 title: "Batocera Splash Then Black Screen: Isolate the Display Output Before Reinstalling"
 description: "A practical troubleshooting guide for when Batocera shows the splash screen and then goes black on a USB-booted PC. Learn to check display output, safe mode, and recovery steps."
-seo_title: "Batocera Black Screen After Boot: Fix the Splash-to-Black Display"
+seo_title: "Batocera Splash Then Black Screen: Isolate the Display Output Before Reinstalling"
 seo_description: "A practical troubleshooting guide for when Batocera shows the splash screen and then goes black on a USB-booted PC. Learn to check display output, safe mode, and recovery steps."
 keywords:
   - "batocera black screen after boot"

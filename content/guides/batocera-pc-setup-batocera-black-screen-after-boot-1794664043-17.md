@@ -1,7 +1,7 @@
 ---
 title: "Batocera Black Screen After Boot: Diagnose the Splash-to-Black Display"
 description: "Troubleshoot Batocera's black screen after boot when booting from USB with a controller. Follow step-by-step checks to isolate the display issue and restore video output."
-seo_title: "Batocera Black Screen After Boot: Fix the Splash-to-Black Display"
+seo_title: "Batocera Black Screen After Boot: Diagnose the Splash-to-Black Display"
 seo_description: "Troubleshoot Batocera's black screen after boot when booting from USB with a controller. Follow step-by-step checks to isolate the display issue and restore video output."
 keywords:
   - "batocera black screen after boot"

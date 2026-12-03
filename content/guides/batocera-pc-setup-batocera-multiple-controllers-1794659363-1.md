@@ -1,7 +1,7 @@
 ---
 title: "Batocera Multiple Controllers Not Detected: Isolate the Input Path Before the Menu"
 description: "Batocera boots from USB but no controller input reaches the menu when multiple controllers are connected. Isolate the input path, interpret results, and verify detection."
-seo_title: "Batocera Multiple Controllers Not Detected: Fix No Input at Menu"
+seo_title: "Batocera Multiple Controllers Not Detected: Isolate the Input Path Before the Menu"
 seo_description: "Batocera boots from USB but no controller input reaches the menu when multiple controllers are connected. Isolate the input path, interpret results, and verify detection."
 keywords:
   - "batocera multiple controllers"

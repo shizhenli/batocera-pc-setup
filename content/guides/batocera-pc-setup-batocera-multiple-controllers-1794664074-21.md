@@ -1,7 +1,7 @@
 ---
 title: "Batocera Multiple Controllers: No Input at the Menu — A Step-by-Step Diagnosis"
 description: "Controller not detected in Batocera? Follow this technician's step-by-step diagnosis for multiple controllers, with exact checks, a verification test, and a rollback note."
-seo_title: "Batocera Multiple Controllers Not Working: Fix No Input at Menu"
+seo_title: "Batocera Multiple Controllers: No Input at the Menu — A Step-by-Step Diagnosis"
 seo_description: "Controller not detected in Batocera? Follow this technician's step-by-step diagnosis for multiple controllers, with exact checks, a verification test, and a rollback note."
 keywords:
   - "batocera multiple controllers"

@@ -1,7 +1,7 @@
 ---
 title: "Batocera Multiple Controllers Not Detected: Isolate the Fault Before the Menu"
 description: "Fix Batocera multiple controllers not detected at the menu. Isolate the faulty controller, verify input, and recover your USB setup safely."
-seo_title: "Batocera Multiple Controllers Not Detected: Fix No Input at Menu"
+seo_title: "Batocera Multiple Controllers Not Detected: Isolate the Fault Before the Menu"
 seo_description: "Fix Batocera multiple controllers not detected at the menu. Isolate the faulty controller, verify input, and recover your USB setup safely."
 keywords:
   - "batocera multiple controllers"

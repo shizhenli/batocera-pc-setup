@@ -1,7 +1,7 @@
 ---
 title: "Batocera Splash Then Black Screen on USB Boot: Isolate the Display Handoff"
 description: "Batocera splash appears then the display goes black when booting from USB with a controller. Follow these checks to isolate the display handoff and restore output."
-seo_title: "Batocera Black Screen After Boot: Fix the Splash-to-Black Display"
+seo_title: "Batocera Splash Then Black Screen on USB Boot: Isolate the Display Handoff"
 seo_description: "Batocera splash appears then the display goes black when booting from USB with a controller. Follow these checks to isolate the display handoff and restore output."
 keywords:
   - "batocera black screen after boot"

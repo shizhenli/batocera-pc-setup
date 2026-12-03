@@ -1,7 +1,7 @@
 ---
 title: "Batocera Black Screen After Boot: Isolate the USB Display Fault"
 description: "Batocera splash appears then goes black when booting from USB with a controller. Follow these checks to isolate the display fault and recover a working boot."
-seo_title: "Batocera Black Screen After Boot: USB Display Fix"
+seo_title: "Batocera Black Screen After Boot: Isolate the USB Display Fault"
 seo_description: "Batocera splash appears then goes black when booting from USB with a controller. Follow these checks to isolate the display fault and recover a working boot."
 keywords:
   - "batocera black screen after boot"

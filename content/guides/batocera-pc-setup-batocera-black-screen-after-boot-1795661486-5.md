@@ -1,7 +1,7 @@
 ---
 title: "Batocera Splash Then Black Screen: Diagnose the Display Handoff"
 description: "Troubleshoot Batocera black screen after boot when the splash appears then display goes black. Check video mode, cable, and safe boot steps to restore output."
-seo_title: "Batocera Black Screen After Boot: Fix the Splash-to-Black Handoff"
+seo_title: "Batocera Splash Then Black Screen: Diagnose the Display Handoff"
 seo_description: "Troubleshoot Batocera black screen after boot when the splash appears then display goes black. Check video mode, cable, and safe boot steps to restore output."
 keywords:
   - "batocera black screen after boot"

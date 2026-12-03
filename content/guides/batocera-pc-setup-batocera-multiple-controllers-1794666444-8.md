@@ -1,7 +1,7 @@
 ---
 title: "Batocera Multiple Controllers: No Input at the Menu? Start Here"
 description: "Batocera boots from USB but no controller input reaches the menu. Follow these checks to diagnose multiple controllers before the setup step, with a safe rollback."
-seo_title: "Batocera Multiple Controllers Not Working: Fix No Input at Menu"
+seo_title: "Batocera Multiple Controllers: No Input at the Menu? Start Here"
 seo_description: "Batocera boots from USB but no controller input reaches the menu. Follow these checks to diagnose multiple controllers before the setup step, with a safe rollback."
 keywords:
   - "batocera multiple controllers"

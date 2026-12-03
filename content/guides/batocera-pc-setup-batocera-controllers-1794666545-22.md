@@ -1,7 +1,7 @@
 ---
 title: "Batocera Controllers Not Detected: Isolate the Input Path Before the Menu"
 description: "A focused troubleshooting walkthrough for when Batocera boots from USB but your controller is not detected and no input reaches the menu. Learn exact checks, result interpretation, and a verification test."
-seo_title: "Batocera Controllers Not Detected: Fix No Input at the Menu"
+seo_title: "Batocera Controllers Not Detected: Isolate the Input Path Before the Menu"
 seo_description: "A focused troubleshooting walkthrough for when Batocera boots from USB but your controller is not detected and no input reaches the menu. Learn exact checks, result interpretation, and a verification test."
 keywords:
   - "batocera controllers"

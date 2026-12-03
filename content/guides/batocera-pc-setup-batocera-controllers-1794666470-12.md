@@ -1,7 +1,7 @@
 ---
 title: "Batocera Controllers Not Working at the Menu: A Step-by-Step Diagnosis"
 description: "Batocera boots but your controller doesn't respond at the menu? Follow this focused diagnosis to restore input and get back to gaming."
-seo_title: "Batocera Controllers Not Detected: Fix No Input at the Menu"
+seo_title: "Batocera Controllers Not Working at the Menu: A Step-by-Step Diagnosis"
 seo_description: "Batocera boots but your controller doesn't respond at the menu? Follow this focused diagnosis to restore input and get back to gaming."
 keywords:
   - "batocera controllers"
