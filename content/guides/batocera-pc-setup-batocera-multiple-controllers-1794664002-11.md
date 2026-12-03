@@ -35,8 +35,6 @@ After any change, reboot fully and press a button on each controller at the menu
 
 If a configuration change causes a regression, restore your previous batocera.conf or controller profile from backup, or reflash the USB image and re-add ROMs. Keep a known-good USB stick unchanged so you can compare behavior.
 
-If these steps do not restore input,
+If these steps do not restore input, [ask for help](/#consult) with your controller models, connection types, and port layout.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller models, connection types, and port layout.

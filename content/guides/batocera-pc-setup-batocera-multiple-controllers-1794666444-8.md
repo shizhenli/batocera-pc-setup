@@ -35,8 +35,6 @@ Return to the controller detection screen and press a button within ten seconds.
 
 If you changed controller mode or ports, revert to the original setup and reboot. Keep a spare wired controller for recovery so you are never locked out of the menu.
 
-If these checks do not restore input,
+If these checks do not restore input, [ask for help](/#consult) with your controller model and port details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port details.

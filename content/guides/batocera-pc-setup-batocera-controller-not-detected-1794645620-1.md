@@ -33,8 +33,6 @@ After remapping or changing ports, return to the main menu and press a direction
 
 ## Rollback and recovery
 
-If a recent configuration change caused this, restore your previous batocera.conf from backup or reflash the USB with the same image. Keep a keyboard attached so you can always recover the menu. If the **batocera controller not detected** problem persists after these steps,
+If a recent configuration change caused this, restore your previous batocera.conf from backup or reflash the USB with the same image. Keep a keyboard attached so you can always recover the menu. If the **batocera controller not detected** problem persists after these steps, [ask for help](/#consult) with your controller model and Batocera version.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and Batocera version.

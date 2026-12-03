@@ -29,8 +29,6 @@ Save settings, shut down completely, then power on with the USB attached and the
 
 ## Rollback and Recovery
 
-If changes make the PC unbootable, re-enter firmware and restore the previous boot order, then re-enable fast boot if it was on. Keep your existing OS drive untouched so you can always boot it. For guided diagnosis,
+If changes make the PC unbootable, re-enter firmware and restore the previous boot order, then re-enable fast boot if it was on. Keep your existing OS drive untouched so you can always boot it. For guided diagnosis, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

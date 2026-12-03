@@ -29,8 +29,6 @@ After remapping or changing the port, reboot once and press a direction on the c
 
 ## Rollback and recovery
 
-If a remap makes things worse, reopen Controller Settings and reset the input configuration to default, then reboot. Keep the original USB port noted so you can return to it. If the controller still never appears,
+If a remap makes things worse, reopen Controller Settings and reset the input configuration to default, then reboot. Keep the original USB port noted so you can return to it. If the controller still never appears, [ask for help](/#consult) with your controller model and port details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port details.

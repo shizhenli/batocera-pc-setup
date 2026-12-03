@@ -6,6 +6,7 @@ seo_description: "Fix batocera usb not booting when your PC skips the USB drive 
 keywords:
   - "batocera usb not booting"
 date: 2026-11-29T10:59:19+08:00
+lastmod: 2026-11-29T21:23:02+08:00
 publishDate: 2026-11-29T10:59:19+08:00
 draft: false
 categories:

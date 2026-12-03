@@ -31,8 +31,6 @@ Return to the main menu and press a direction on the d-pad or stick. The highlig
 
 If you changed mappings while diagnosing, reset the controller configuration to default in Controller Settings, then reboot. This undoes a bad mapping without touching your ROMs or saves. Keep the USB stick unchanged so you can retry the same boot.
 
-If the device never appears in the list after these checks,
+If the device never appears in the list after these checks, [ask for help](/#consult) with the controller model and connection type.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with the controller model and connection type.

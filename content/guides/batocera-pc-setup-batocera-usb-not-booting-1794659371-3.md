@@ -33,8 +33,6 @@ With the USB first in boot order, save and restart. A successful result shows th
 
 ## Rollback note
 
-If changes make the PC unbootable, re-enter firmware setup and restore the previous boot order, then re-enable Secure Boot and Fast Boot. This returns you to a working OS while you address the **batocera usb not booting** fault. For a guided diagnosis,
+If changes make the PC unbootable, re-enter firmware setup and restore the previous boot order, then re-enable Secure Boot and Fast Boot. This returns you to a working OS while you address the **batocera usb not booting** fault. For a guided diagnosis, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Plug in a USB keyboard and navigate the menu. If the keyboard works but the cont
 
 If you recently changed controller settings, boot with a fresh Batocera USB or reset the controller configuration from the menu. This restores default input handling without wiping your games.
 
-For persistent **batocera controllers** detection failures, confirm your controller model is supported and try a different USB cable. If the issue remains after these checks,
+For persistent **batocera controllers** detection failures, confirm your controller model is supported and try a different USB cable. If the issue remains after these checks, [ask for help](/#consult) with your controller model and connection type.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and connection type.

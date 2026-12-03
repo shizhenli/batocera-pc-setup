@@ -35,8 +35,6 @@ Boot normally without edits. You should see the splash, then the main menu withi
 
 If an edit makes things worse, re-edit the boot entry and remove your change, or restore the previous `batocera.conf` from backup. Keep the USB unchanged until you confirm the menu appears.
 
-If these checks do not restore the menu,
+If these checks do not restore the menu, [ask for help](/#consult) with your GPU model and boot log.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your GPU model and boot log.

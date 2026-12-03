@@ -33,8 +33,6 @@ With the USB in a rear port and Secure Boot off, power on and open the boot menu
 
 ## Rollback and recovery
 
-If changes to BIOS leave the PC unbootable, re-enter setup and restore default settings, then re-enable Secure Boot if your main OS requires it. Keep your original OS drive untouched so you can always boot back. For a guided diagnosis of **batocera usb not booting**,
+If changes to BIOS leave the PC unbootable, re-enter setup and restore default settings, then re-enable Secure Boot if your main OS requires it. Keep your original OS drive untouched so you can always boot back. For a guided diagnosis of **batocera usb not booting**, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

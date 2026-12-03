@@ -31,8 +31,6 @@ Boot once more with the working cable and port, wait two minutes, then press a c
 
 If safe mode works but normal boot does not, revert any recent video or resolution change from the Batocera menu, or rewrite the USB image to a spare drive. Keep the original USB untouched until the replacement boots.
 
-If these checks do not restore the display,
+If these checks do not restore the display, [ask for help](/#consult) with your GPU model and cable type.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your GPU model and cable type.

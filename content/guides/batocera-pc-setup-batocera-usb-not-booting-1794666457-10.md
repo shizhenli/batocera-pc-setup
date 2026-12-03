@@ -33,8 +33,6 @@ Boot again and select the USB entry manually. Success means the Batocera menu ap
 
 ## Rollback and recovery
 
-Before changing firmware settings, record the original boot order and mode so you can restore them. If a rewrite fails, keep the previous working image or a backup stick so the PC remains usable. For a guided diagnosis of your specific firmware and image combination,
+Before changing firmware settings, record the original boot order and mode so you can restore them. If a rewrite fails, keep the previous working image or a backup stick so the PC remains usable. For a guided diagnosis of your specific firmware and image combination, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

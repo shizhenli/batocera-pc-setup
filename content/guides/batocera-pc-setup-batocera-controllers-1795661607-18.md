@@ -33,8 +33,6 @@ Reboot Batocera with only that controller connected. At the menu, press the d-pa
 
 ## Rollback note
 
-If you changed controller settings in a config file, restore the previous backup before rebooting. If the controller still fails after these checks,
+If you changed controller settings in a config file, restore the previous backup before rebooting. If the controller still fails after these checks, [ask for help](/#consult) with your controller model and port type.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port type.

@@ -31,8 +31,6 @@ Reboot with only that controller connected and no hub. At the menu, press the d-
 
 If a recent configuration change caused this, restore your previous Batocera configuration from backup or reflash the USB stick with a fresh image, then reconnect the controller before first boot. Keep a keyboard attached so you can always reach the settings menu.
 
-For a guided diagnosis of your **batocera controllers**,
+For a guided diagnosis of your **batocera controllers**, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

@@ -35,8 +35,6 @@ Boot three times with the cable reseated, the controller unplugged, and nomodese
 
 If a config edit causes a new failure, remove nomodeset and restore the previous boot entry. Keep a second USB with a known-good image so you can compare behavior before changing more settings.
 
-If the checks do not isolate the fault,
+If the checks do not isolate the fault, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

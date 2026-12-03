@@ -31,8 +31,6 @@ Disconnect all but one controller. Reboot and test menu navigation. If that cont
 
 If input worked before a recent change, restore your previous Batocera configuration backup or reflash the USB image. Keep a keyboard attached so you can always reach the terminal and recover.
 
-If these steps do not restore input,
+If these steps do not restore input, [ask for help](/#consult) with your `lsusb` output and controller models.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your `lsusb` output and controller models.

@@ -29,8 +29,6 @@ Reboot with exactly one controller connected. Open the controller mapping screen
 
 ## Recovery note
 
-If changes make things worse, remove any saved controller profile and reboot with a single wired controller. This returns you to a known state before retesting. For a guided diagnosis of your exact hardware,
+If changes make things worse, remove any saved controller profile and reboot with a single wired controller. This returns you to a known state before retesting. For a guided diagnosis of your exact hardware, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

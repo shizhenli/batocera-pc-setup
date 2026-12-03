@@ -31,8 +31,6 @@ After reconfiguring, return to the main menu and press a direction. If the highl
 
 If changes made things worse, delete the controller profile from the settings and reboot. Batocera will recreate a default profile on next detection.
 
-If these steps don't resolve your **batocera controllers** issue,
+If these steps don't resolve your **batocera controllers** issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) for a guided diagnosis.

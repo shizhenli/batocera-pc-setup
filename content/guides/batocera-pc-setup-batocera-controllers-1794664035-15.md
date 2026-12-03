@@ -31,8 +31,6 @@ Connect a known-working USB keyboard. If the keyboard works but the controller d
 
 If you changed controller mappings or emulator settings, restore the previous configuration from the backup or reset the input configuration to defaults. Reboot and retest with the same port and cable to confirm the change did not persist.
 
-If the controller still does not appear in `lsusb`, try another cable or controller to rule out hardware. For further diagnosis,
+If the controller still does not appear in `lsusb`, try another cable or controller to rule out hardware. For further diagnosis, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ With the USB set first in boot order, restart. You should reach the Batocera men
 
 ## Rollback note
 
-Before changing BIOS settings, photograph each screen. If the PC fails to boot normally afterward, restore those settings and re-enable Secure Boot. If the diagnosis stalls,
+Before changing BIOS settings, photograph each screen. If the PC fails to boot normally afterward, restore those settings and re-enable Secure Boot. If the diagnosis stalls, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

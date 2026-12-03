@@ -30,8 +30,6 @@ After any change, reboot and try moving the menu cursor with the controller. Suc
 ## Rollback and recovery
 If a configuration change makes things worse, you can reset controller settings from the same menu or restore a previous backup of your Batocera configuration. Keep a keyboard handy for navigation.
 
-If these steps do not restore input, the issue may be specific to your hardware or Batocera build. For a guided diagnosis of your **batocera controllers**,
+If these steps do not restore input, the issue may be specific to your hardware or Batocera build. For a guided diagnosis of your **batocera controllers**, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

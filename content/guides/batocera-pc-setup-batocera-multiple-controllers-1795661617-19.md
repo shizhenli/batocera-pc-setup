@@ -29,8 +29,6 @@ Disconnect every controller except one, reboot, and try the menu again. If that 
 
 ## Recovery note
 
-If a bad mapping persists, delete the controller configuration from the system settings and redo it from scratch. Keep your USB stick's config backup so you can restore the previous state if the redo fails. If the single-pad test still shows no input,
+If a bad mapping persists, delete the controller configuration from the system settings and redo it from scratch. Keep your USB stick's config backup so you can restore the previous state if the redo fails. If the single-pad test still shows no input, [ask for help](/#consult) with your controller model and port type.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port type.

@@ -37,8 +37,6 @@ After reconfiguring, return to the main menu and press the d-pad and a face butt
 
 ## Rollback note
 
-If reconfiguration makes things worse, restore the previous controller profile from the backup Batocera creates automatically, or reboot without saving changes. For persistent **batocera controller not detected** issues,
+If reconfiguration makes things worse, restore the previous controller profile from the backup Batocera creates automatically, or reboot without saving changes. For persistent **batocera controller not detected** issues, [ask for help](/#consult) with your `lsusb` output and controller model.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your `lsusb` output and controller model.

@@ -33,8 +33,6 @@ After adjusting BIOS and rewriting if needed, boot again and open the boot menu.
 
 ## Rollback note
 
-If changes make things worse, restore your previous BIOS boot mode and Secure Boot setting. Your existing OS remains untouched on its own drive. For guided diagnosis,
+If changes make things worse, restore your previous BIOS boot mode and Secure Boot setting. Your existing OS remains untouched on its own drive. For guided diagnosis, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

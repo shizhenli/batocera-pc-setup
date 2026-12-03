@@ -31,8 +31,6 @@ With one controller connected, open the controller configuration screen from the
 
 If a recent change caused this, revert it: remove any custom controller configuration you added and reboot with only the original controller. Keep a backup of your userdata so you can restore it if input stops working after an update.
 
-If these checks do not restore input,
+If these checks do not restore input, [ask for help](/#consult) with your controller models and connection order.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller models and connection order.

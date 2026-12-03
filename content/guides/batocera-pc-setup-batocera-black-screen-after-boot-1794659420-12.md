@@ -35,8 +35,6 @@ After each change, reboot and observe: does the splash appear, and does the menu
 
 If a recent config change caused the issue, restore the previous batocera.conf from backup. If you cannot reach the menu, re-flash the USB image to a spare stick and boot from it to confirm hardware health. This is your safe rollback point.
 
-If these steps do not resolve your **batocera black screen after boot**,
+If these steps do not resolve your **batocera black screen after boot**, [ask for help](/#consult) with your hardware details and what you observed at each check.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your hardware details and what you observed at each check.

@@ -29,10 +29,8 @@ With the USB set first in boot order, restart. You should see the Batocera splas
 
 ## Rollback and Recovery
 
-If changes to BIOS cause instability, reset BIOS to defaults. If re-flashing fails, use the previous working USB image or revert to your original OS boot order. For persistent issues,
+If changes to BIOS cause instability, reset BIOS to defaults. If re-flashing fails, use the previous working USB image or revert to your original OS boot order. For persistent issues, [ask for help](/#consult) before making further changes.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) before making further changes.
 
 Remember, a controlled diagnosis of **batocera usb not booting** starts with confirming the USB is detected and bootable.

@@ -31,8 +31,6 @@ Connect a different monitor or a TV at 1080p. If the image appears there, your p
 
 If a settings change caused the black screen, mount the USB on another computer and restore the previous batocera.conf from backup, or rename it to force defaults. This returns the stick to a bootable state without reinstalling.
 
-If the black screen persists after these checks,
+If the black screen persists after these checks, [ask for help](/#consult) with your GPU model and the exact point the screen goes dark. That context turns a **batocera black screen after boot** into a solvable output problem rather than a dead end.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your GPU model and the exact point the screen goes dark. That context turns a **batocera black screen after boot** into a solvable output problem rather than a dead end.

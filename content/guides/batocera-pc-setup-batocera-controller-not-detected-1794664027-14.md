@@ -27,8 +27,6 @@ Reboot Batocera and watch the controller LED during boot. Once the menu loads, p
 ## Rollback and recovery
 If you changed controller settings in Batocera, revert them by booting without the controller, then reconnect it. If the system still ignores input, use a keyboard to navigate to the controller configuration menu and reset to defaults.
 
-If these steps do not resolve your **batocera controller not detected** issue,
+If these steps do not resolve your **batocera controller not detected** issue, [ask for help](/#consult) with your controller model and LED behavior.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and LED behavior.

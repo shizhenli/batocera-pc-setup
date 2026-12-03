@@ -35,8 +35,6 @@ After any change, reboot and press a direction on the controller at the menu. Su
 
 If a recent mapping change caused this, restore your previous controller configuration from the backup or reset input mappings to defaults, then retest. Keep a keyboard attached so you can always navigate back.
 
-If these checks leave you at the same point,
+If these checks leave you at the same point, [ask for help](/#consult) with your controller model and port details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port details.

@@ -31,8 +31,6 @@ After reseating or re-pairing, return to the menu and press a direction on the D
 
 If you changed mappings, reset the controller configuration to default before retesting. Keep a keyboard attached so you can always navigate the menu, and if a bad mapping locks you out, delete the controller configuration from the boot USB and reboot.
 
-If these checks leave you at the same controller is not detected step,
+If these checks leave you at the same controller is not detected step, [ask for help](/#consult) with your controller model and what the Controllers list shows. For more on **batocera controllers**, confirm detection before changing any mapping.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and what the Controllers list shows. For more on **batocera controllers**, confirm detection before changing any mapping.

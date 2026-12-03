@@ -35,8 +35,6 @@ Boot again with the safe video mode and no controller attached. You should reach
 
 Before reflashing, copy your roms and saves to another drive. Keep the previous working image until the new one boots successfully. If the reflash fails, restore the old image and test with a different USB port.
 
-If these steps do not restore the menu,
+If these steps do not restore the menu, [ask for help](/#consult) with your PC model, GPU, and the exact point where the screen goes black.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your PC model, GPU, and the exact point where the screen goes black.

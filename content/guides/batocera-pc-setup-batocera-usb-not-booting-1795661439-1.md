@@ -33,8 +33,6 @@ Reboot with the USB still in the rear port and open the boot menu again. Select 
 
 If you changed boot order or mode and the PC no longer starts its existing OS, re-enter BIOS, restore the previous boot order, and set the original boot mode. Remove the USB before rebooting to confirm the internal system still starts.
 
-If the drive never appears in the boot menu after these checks, the image or the USB itself needs attention. For a guided next step,
+If the drive never appears in the boot menu after these checks, the image or the USB itself needs attention. For a guided next step, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

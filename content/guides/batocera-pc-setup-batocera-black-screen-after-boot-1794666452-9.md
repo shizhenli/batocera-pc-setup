@@ -33,8 +33,6 @@ Boot again from the USB. The expected result is the splash followed by the main 
 
 ## Rollback and recovery
 
-Keep a copy of the original boot configuration file before editing. If the edit makes boot worse, restore that copy and the USB will boot as before. For a persistent **batocera black screen after boot**,
+Keep a copy of the original boot configuration file before editing. If the edit makes boot worse, restore that copy and the USB will boot as before. For a persistent **batocera black screen after boot**, [ask for help](/#consult) with your display model and connection type.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your display model and connection type.

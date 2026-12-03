@@ -29,8 +29,6 @@ In the terminal, run `evtest` and select the controller's event number. Press bu
 
 ## Verify the fix
 
-Return to the menu with F4 or restart. Press a button; if the menu responds, the controller is detected. If not, roll back by unplugging all controllers, rebooting, and connecting one pad only. If input still fails,
+Return to the menu with F4 or restart. Press a button; if the menu responds, the controller is detected. If not, roll back by unplugging all controllers, rebooting, and connecting one pad only. If input still fails, [ask for help](/#consult) with your `lsusb` and `evtest` output.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your `lsusb` and `evtest` output.

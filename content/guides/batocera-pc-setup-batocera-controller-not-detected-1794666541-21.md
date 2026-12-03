@@ -27,8 +27,6 @@ With the controller connected directly, reboot once and return to the menu. Pres
 ## Rollback and recovery
 If you changed any controller configuration while troubleshooting, revert those changes before rebooting again, so a bad mapping does not mask a working device. Keep a keyboard attached so you can always reach the menu and undo edits.
 
-If the device list remains empty after direct-port testing, treat it as a hardware path fault and stop changing software settings. For a guided diagnosis of your exact setup,
+If the device list remains empty after direct-port testing, treat it as a hardware path fault and stop changing software settings. For a guided diagnosis of your exact setup, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

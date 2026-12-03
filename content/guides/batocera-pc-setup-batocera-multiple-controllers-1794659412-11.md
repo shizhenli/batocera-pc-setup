@@ -27,8 +27,6 @@ Use a wired keyboard to reach the menu. If the keyboard works, Batocera is runni
 ## Rollback and recovery
 If you changed controller settings in Batocera, rename the controller configuration file in the userdata system config folder and reboot. Batocera will recreate defaults. Keep a backup of the original file so you can restore it if needed.
 
-If these checks do not isolate the fault,
+If these checks do not isolate the fault, [ask for help](/#consult) with your controller model and port details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port details.

@@ -27,8 +27,6 @@ After making changes, reboot and watch for the splash screen. If the display rem
 ## Rollback and recovery
 Keep a backup of any configuration file you edit. If Batocera fails to boot after changes, restore the backup or re-flash the USB stick with a fresh image. This ensures you can always return to a known working state.
 
-If these steps don't resolve your **batocera black screen after boot**,
+If these steps don't resolve your **batocera black screen after boot**, [ask for help](/#consult) for further diagnosis.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) for further diagnosis.

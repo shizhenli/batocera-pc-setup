@@ -29,10 +29,8 @@ After the reboot, press a directional button and the confirm button. If the menu
 
 ## Rollback and recovery
 
-If you changed controller settings before this happened, revert them to defaults from the same menu. If the controller worked previously, remove any recently added USB devices and retest. Should the device remain invisible,
+If you changed controller settings before this happened, revert them to defaults from the same menu. If the controller worked previously, remove any recently added USB devices and retest. Should the device remain invisible, [ask for help](/#consult) with your controller model and connection type.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and connection type.
 
 Once the menu responds, complete the controller mapping and save it so the fix persists across reboots.

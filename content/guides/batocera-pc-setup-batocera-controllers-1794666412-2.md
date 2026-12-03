@@ -31,8 +31,6 @@ After any change, reboot and press a direction on the D-pad at the main menu. Th
 
 If a change makes things worse, reconnect the controller to its original port and reboot. For persistent mapping problems, remove the controller configuration for that device and let Batocera recreate it on the next boot.
 
-If these checks leave you stuck,
+If these checks leave you stuck, [ask for help](/#consult) with your controller model and port details. For more on **batocera controllers**, confirm the device is seen before changing settings.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port details. For more on **batocera controllers**, confirm the device is seen before changing settings.

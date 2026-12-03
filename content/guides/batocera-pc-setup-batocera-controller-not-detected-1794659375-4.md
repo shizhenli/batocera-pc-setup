@@ -33,8 +33,6 @@ With the controller connected directly, reboot and press a button at the menu. S
 
 If you changed controller settings before this happened, restore the previous configuration from your backup, or rename the controller configuration file so Batocera regenerates defaults on the next boot. Keep your working USB drive untouched while testing so you always have a known-good boot.
 
-If these checks leave you without input,
+If these checks leave you without input, [ask for help](/#consult) with your controller model and port details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your controller model and port details.

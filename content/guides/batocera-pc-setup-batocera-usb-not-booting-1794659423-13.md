@@ -35,8 +35,6 @@ Power off, reinsert the USB in the confirmed port, and boot straight to the firm
 
 If you changed firmware mode or boot order, restore the original values before handing the PC back to its normal OS. If you reflash the USB, keep the previous image until the new one boots.
 
-If the drive still will not start,
+If the drive still will not start, [ask for help](/#consult) with your firmware mode and USB entry name.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your firmware mode and USB entry name.

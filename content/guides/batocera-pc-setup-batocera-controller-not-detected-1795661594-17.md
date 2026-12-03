@@ -35,8 +35,6 @@ After any change, reboot and attempt to navigate the menu with the controller. S
 
 If you modified configuration files, revert to the previous version or restore a backup of your Batocera user data. This prevents a misconfiguration from blocking input entirely.
 
-If the **batocera controller not detected** issue persists after these steps,
+If the **batocera controller not detected** issue persists after these steps, [ask for help](/#consult) for a guided diagnosis.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) for a guided diagnosis.

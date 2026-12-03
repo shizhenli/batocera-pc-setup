@@ -29,8 +29,6 @@ Reboot with the controller connected and watch the first menu. Press a face butt
 
 If you changed controller settings, restore the previous configuration from the backup you made, or reset the controller configuration to defaults. Keep the keyboard connected until input works, so you can always recover the menu.
 
-If these checks still leave **batocera controllers** undetected,
+If these checks still leave **batocera controllers** undetected, [ask for help](/#consult) with your `lsusb` output and port details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your `lsusb` output and port details.

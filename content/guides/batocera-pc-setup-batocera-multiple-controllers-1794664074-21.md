@@ -30,8 +30,6 @@ With one controller connected and detected, open a game list and press a directi
 ## Rollback note
 If a configuration change made things worse, restore your previous controller profile from the backup you made before editing, or remove the last controller mapping and reboot. Don't stack more changes on a broken state.
 
-If the checks above don't isolate the fault,
+If the checks above don't isolate the fault, [ask for help](/#consult) with your port layout and controller models.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your port layout and controller models.

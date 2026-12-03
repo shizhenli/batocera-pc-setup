@@ -31,8 +31,6 @@ After any change, boot to the splash and wait for the menu. Success means the me
 
 If a change makes things worse, revert it before trying another step. Keep a second USB drive with a known-good Batocera image so you can compare behavior without altering your main install. Do not edit boot files until you have confirmed the machine reaches the menu with a direct display connection.
 
-If the display still drops after these checks,
+If the display still drops after these checks, [ask for help](/#consult) with your GPU, cable type, and whether menu sounds play.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your GPU, cable type, and whether menu sounds play.

@@ -27,8 +27,6 @@ With the controller connected, reboot and watch the boot process. If Batocera sh
 ## Rollback and recovery
 If you recently changed controller settings, restore the previous configuration by renaming the controller profile in the userdata system config folder, or boot with a keyboard and reset input mappings. Keep a keyboard attached as a fallback so you can always reach the menu.
 
-When these steps don't resolve why **batocera controllers** stay silent,
+When these steps don't resolve why **batocera controllers** stay silent, [ask for help](/#consult) with your log details for a targeted review.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your log details for a targeted review.

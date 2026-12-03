@@ -31,8 +31,6 @@ After adjusting connections, reboot and press a button during the boot menu. If 
 
 If changes cause instability, revert to your previous configuration by restoring a backup of the boot partition or re-flashing the USB image. Keep a keyboard handy as a fallback to navigate menus.
 
-If the controller still isn't detected,
+If the controller still isn't detected, [ask for help](/#consult) for a guided diagnosis.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) for a guided diagnosis.

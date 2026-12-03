@@ -31,8 +31,6 @@ With the USB first in boot order and Secure Boot off, restart. You should see th
 
 If changes make the PC unbootable, re-enter firmware setup and restore default boot settings, then set the internal disk first again. Your existing OS remains untouched because these steps only change boot selection.
 
-If the drive is detected but **Batocera USB not booting** persists after these checks,
+If the drive is detected but **Batocera USB not booting** persists after these checks, [ask for help](/#consult) with your firmware boot menu details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your firmware boot menu details.

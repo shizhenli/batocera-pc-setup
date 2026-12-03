@@ -35,8 +35,6 @@ After any change, return to the menu and press a button. If the menu responds, i
 
 ## Rollback and recovery
 
-If a configuration change breaks input entirely, remove the USB drive, mount it on another computer, and delete the `batocera.conf` file from the `boot` partition to reset controller settings. If you need guided help,
+If a configuration change breaks input entirely, remove the USB drive, mount it on another computer, and delete the `batocera.conf` file from the `boot` partition to reset controller settings. If you need guided help, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

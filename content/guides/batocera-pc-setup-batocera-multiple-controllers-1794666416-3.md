@@ -31,8 +31,6 @@ With one controller connected directly, reboot and press a direction on the menu
 
 If a configuration change caused the loss, restore your previous controller mapping from the backup you made before editing, or remove the last added controller profile and reboot. Keep the USB drive unchanged until input is restored so you can compare behavior.
 
-If these checks do not isolate the fault,
+If these checks do not isolate the fault, [ask for help](/#consult) with your port map and controller models.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your port map and controller models.

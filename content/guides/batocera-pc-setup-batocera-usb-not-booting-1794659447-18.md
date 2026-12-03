@@ -33,8 +33,6 @@ Boot the USB and confirm you reach the Batocera menu with the controller respond
 
 ## Rollback note
 
-Record your original boot mode and Secure Boot state before changing them, and restore those values if Batocera still won't start so your existing OS keeps booting normally. For a guided diagnosis of **batocera usb not booting**,
+Record your original boot mode and Secure Boot state before changing them, and restore those values if Batocera still won't start so your existing OS keeps booting normally. For a guided diagnosis of **batocera usb not booting**, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

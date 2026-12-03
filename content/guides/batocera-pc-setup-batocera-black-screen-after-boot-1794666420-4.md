@@ -29,8 +29,6 @@ At the boot menu, choose the safe video or verbose entry if your build offers it
 
 ## Verify and recover
 
-After any change, reboot once and confirm the menu stays visible for two minutes. If you edited configuration files, keep a backup and restore it if the screen goes black again. For hands-on help,
+After any change, reboot once and confirm the menu stays visible for two minutes. If you edited configuration files, keep a backup and restore it if the screen goes black again. For hands-on help, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

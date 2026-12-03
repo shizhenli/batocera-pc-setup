@@ -33,10 +33,8 @@ Reboot the PC with the controller already connected. At the menu, move the stick
 
 ## Rollback and Recovery
 
-If you changed any controller configuration, revert it before rebooting again. Keep the USB drive unchanged so you can return to the previous state. For guided diagnosis,
+If you changed any controller configuration, revert it before rebooting again. Keep the USB drive unchanged so you can return to the previous state. For guided diagnosis, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).
 
 A **batocera controller not detected** fault is usually a port, cable, or mode issue, so verify those before editing configuration.

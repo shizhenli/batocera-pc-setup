@@ -33,8 +33,6 @@ Reboot with both controllers connected to rear ports. At the menu, press a butto
 
 ## Rollback and recovery
 
-If you changed controller order or udev rules, restore the previous configuration by renaming your backup file back. If Batocera still fails to detect any controller, boot without controllers, then reconnect one at a time to rebuild the input map. For persistent **batocera multiple controllers** detection issues,
+If you changed controller order or udev rules, restore the previous configuration by renaming your backup file back. If Batocera still fails to detect any controller, boot without controllers, then reconnect one at a time to rebuild the input map. For persistent **batocera multiple controllers** detection issues, [ask for help](/#consult) with your `lsusb` and `evtest` output.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your `lsusb` and `evtest` output.

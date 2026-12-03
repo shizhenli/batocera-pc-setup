@@ -33,8 +33,6 @@ With the USB selected in the boot menu, you should see the Batocera splash and t
 
 If changes prevent the PC from starting its existing OS, re-enter BIOS and restore the previous boot order or re-enable Secure Boot. Keep the original OS drive untouched and use the boot menu for one-time USB boot attempts.
 
-If the drive never appears,
+If the drive never appears, [ask for help](/#consult) with your PC model and USB details.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your PC model and USB details.

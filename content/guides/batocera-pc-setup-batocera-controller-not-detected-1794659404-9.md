@@ -33,8 +33,6 @@ After saving, return to the main menu and press the d-pad and a face button. The
 
 ## Rollback Note
 
-If changes make things worse, delete the controller profile you just created and reboot; Batocera will prompt for input again. For a persistent **batocera controller not detected** case,
+If changes make things worse, delete the controller profile you just created and reboot; Batocera will prompt for input again. For a persistent **batocera controller not detected** case, [ask for help](/#consult).
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult).

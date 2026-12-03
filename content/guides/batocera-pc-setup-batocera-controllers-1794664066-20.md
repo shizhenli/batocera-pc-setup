@@ -33,8 +33,6 @@ After rebooting, return to the main menu and press a direction on the D-pad. The
 ## Rollback note
 If the controller still fails, revert any recent changes to `/userdata/system/configs/` by restoring a backup, or reflash the USB with a fresh image to rule out corruption.
 
-If these steps don't restore input,
+If these steps don't restore input, [ask for help](/#consult) with your `lsusb` output and controller model so we can diagnose further. For persistent issues with **batocera controllers**, a controlled check of the USB port and cable often reveals the culprit.
 
 ![A mini PC, controller, and monitor running a Batocera game](/images/service-detail-960.webp "Batocera x86 PC and television test setup")
-
-[Ask for help](/#consult) with your `lsusb` output and controller model so we can diagnose further. For persistent issues with **batocera controllers**, a controlled check of the USB port and cable often reveals the culprit.
