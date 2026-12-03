@@ -1,7 +1,7 @@
 ---
 title: "Batocera Splash Then Black Screen: A Step-by-Step Diagnosis for USB Boots"
 description: "Batocera splash appears then goes black on a USB boot? Follow these checks to isolate the display output, resolution, and video mode without guessing."
-seo_title: "Batocera Black Screen After Boot: Diagnose the Splash-to-Black Display"
+seo_title: "Batocera Splash Then Black Screen: A Step-by-Step Diagnosis for USB Boots"
 seo_description: "Batocera splash appears then goes black on a USB boot? Follow these checks to isolate the display output, resolution, and video mode without guessing."
 keywords:
   - "batocera black screen after boot"
